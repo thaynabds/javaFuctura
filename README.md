@@ -1,5 +1,7 @@
 # javaFuctura
 
+<!-- testes -->[![Testes](https://img.shields.io/badge/testes-19%20automatizados-2e7d32)](.github/workflows/testes.yml)<!-- /testes -->
+
 Exercícios de Java da Academia Java Full-Stack, Fuctura Tecnologia.
 
 O repositório tinha só `.class` e um `.jar`. Quem abria o projeto não via o programa. Esta versão traz o código fonte das aulas, com regras separadas da leitura do teclado, e testes automatizados.
